@@ -5,14 +5,12 @@ public class FirstRepeatingCharacterFinder {
         Scanner sc = new Scanner(System.in);
         String s = sc.nextLine();
 
-        boolean[] seen = new boolean[256];
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
-            if (seen[ch]) {
+            if (s.indexOf(ch, i + 1) != -1) {
                 System.out.println(ch);
                 break;
             }
-            seen[ch] = true;
         }
 
         sc.close();
