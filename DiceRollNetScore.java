@@ -4,7 +4,7 @@
 
 import java.util.*;
 
-public class Hello {
+public class  DiceRollNetScore {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
