@@ -7,13 +7,19 @@ public class FirstRepeatingCharacter {
         String s = sc.nextLine();
 
         Set<Character> seen = new HashSet<>();
-        for (int i = s.length() - 1; i >= 0; i--) {
+        char lastRepeating = '\0';
+
+        for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
             if (seen.contains(c)) {
-                System.out.println(c);
-                return;
+                lastRepeating = c;
+            } else {
+                seen.add(c);
             }
-            seen.add(c);
+        }
+
+        if (lastRepeating != '\0') {
+            System.out.println(lastRepeating);
         }
     }
 }
